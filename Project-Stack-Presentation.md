@@ -1,5 +1,3 @@
-# Project Stack Presentation
-
 ![image](https://user-images.githubusercontent.com/106961767/186559361-c96c51d9-3851-444d-b6d6-b525abc5f372.png)
 ![image](https://user-images.githubusercontent.com/106961767/186559388-644fa061-4483-480e-b747-a1d73af3244a.png)
 ![image](https://user-images.githubusercontent.com/106961767/186559416-7bf6226b-6046-49f7-a8ce-b4896342ac94.png)
